@@ -3,8 +3,6 @@ import { JobDetailPage } from "@/components/jobs/job-detail-page";
 import { demoJobs } from "@/config/jobs";
 import type { Locale } from "@/config/site";
 
-export const instant = false;
-
 export function generateStaticParams() {
   return demoJobs.map((job) => ({ locale: "en", jobSlug: job.slug }));
 }

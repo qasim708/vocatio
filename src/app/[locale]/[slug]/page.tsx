@@ -5,8 +5,6 @@ import { locales, type Locale } from "@/config/site";
 import { getPageRoute, pageRoutes } from "@/config/navigation";
 import { getPageContent } from "@/config/page-content";
 
-export const instant = false;
-
 export function generateStaticParams({
   params,
 }: {
