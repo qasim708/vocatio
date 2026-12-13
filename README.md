@@ -20,6 +20,19 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Screenshots
+
+Desktop and mobile captures are available in [screenshots/desktop](./screenshots/desktop) and [screenshots/mobile](./screenshots/mobile).
+
+| Page | German | English |
+| --- | --- | --- |
+| Home | [Desktop](./screenshots/desktop/home.png) · [Mobile](./screenshots/mobile/home.png) | [Desktop](./screenshots/desktop/home-en.png) · [Mobile](./screenshots/mobile/home-en.png) |
+| For companies | [Desktop](./screenshots/desktop/for-companies.png) · [Mobile](./screenshots/mobile/for-companies.png) | [Desktop](./screenshots/desktop/for-companies-en.png) · [Mobile](./screenshots/mobile/for-companies-en.png) |
+| For individuals | [Desktop](./screenshots/desktop/for-individuals.png) · [Mobile](./screenshots/mobile/for-individuals.png) | [Desktop](./screenshots/desktop/for-individuals-en.png) · [Mobile](./screenshots/mobile/for-individuals-en.png) |
+| Jobs | [Desktop](./screenshots/desktop/jobs.png) · [Mobile](./screenshots/mobile/jobs.png) | [Desktop](./screenshots/desktop/jobs-en.png) · [Mobile](./screenshots/mobile/jobs-en.png) |
+| AI Career Hub | [Desktop](./screenshots/desktop/ai-career-hub.png) · [Mobile](./screenshots/mobile/ai-career-hub.png) | [Desktop](./screenshots/desktop/ai-career-hub-en.png) · [Mobile](./screenshots/mobile/ai-career-hub-en.png) |
+| Contact | [Desktop](./screenshots/desktop/contact.png) · [Mobile](./screenshots/mobile/contact.png) | [Desktop](./screenshots/desktop/contact-en.png) · [Mobile](./screenshots/mobile/contact-en.png) |
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
