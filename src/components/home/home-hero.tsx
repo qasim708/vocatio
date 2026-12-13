@@ -50,7 +50,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
         <div className="relative hidden min-h-[460px] items-end justify-end lg:flex animate-fade-up-delayed">
           <div className="relative h-[430px] w-[88%] overflow-hidden rounded-[2.25rem] bg-navy shadow-[0_32px_80px_rgba(19,40,63,.18)]">
             <Image
-              src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=88"
+              src="/hero-team.jpg"
               alt={locale === "de" ? "Professionelle Zusammenarbeit in einem modernen Büro" : "Professional collaboration in a modern office"}
               fill
               sizes="(max-width: 1024px) 0px, 42vw"

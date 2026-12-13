@@ -21,10 +21,6 @@ export function AICareerHub({ locale }: { locale: Locale }) {
   return (
     <section className="bg-mist py-12 sm:py-16">
       <Container>
-        <div className="mb-6 flex items-center justify-between rounded-2xl border border-gold/30 bg-gold/10 px-5 py-4">
-          <p className="text-sm font-bold text-navy">{german ? "Demomodus – KI-Ergebnisse werden lokal simuliert." : "Demo mode – AI results are simulated locally."}</p>
-          <span className="hidden rounded-full bg-white px-3 py-1 text-xs font-bold text-teal sm:inline">API-ready</span>
-        </div>
         <div className="grid gap-6 lg:grid-cols-[220px_1fr]">
           <nav className="h-fit rounded-[1.5rem] border border-navy/8 bg-white p-3" aria-label={german ? "KI-Werkzeuge" : "AI tools"}>
             {tools.map(({ id, label, icon: Icon }) => (

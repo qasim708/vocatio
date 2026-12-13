@@ -68,7 +68,7 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} data-scroll-behavior="smooth">
-      <body>
+      <body suppressHydrationWarning>
         <a
           href="#main-content"
           className="sr-only fixed left-4 top-4 z-[100] rounded-full bg-gold px-5 py-3 text-sm font-black text-navy focus:not-sr-only"
